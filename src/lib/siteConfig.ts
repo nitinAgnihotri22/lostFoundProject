@@ -28,7 +28,7 @@ export interface SiteConfig extends SiteSettings {
 export const siteConfig: SiteConfig = {
   name: 'LostFound',
   /** Public URL, used by sitemap.xml, robots.txt and canonical links. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://lostfound.example.com').replace(/\/$/, ''),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://lostfoundaround.com').replace(/\/$/, ''),
 
   company: {
     legalName: 'LostFound Technologies Private Limited', // TODO
